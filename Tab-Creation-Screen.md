@@ -19,7 +19,7 @@ On the left, you'll find your file functions. From left to right, they are:
 - Save: saves the tabs on the kalimba
 - Open: opens a song you've saved
 - Export: creates a pdf of your tabs (currently buggy)
-- Play: plays whatever notes are on the kalimba currently.
+- Play: plays whatever notes are on the kalimba currently. Left click plays from the beginning of the song, right click plays from the last note you edited. 
 
 In the middle, you can change the title and tempo by clicking on them. In order to confirm the title and tempo changes, press "enter" when you're done
 
