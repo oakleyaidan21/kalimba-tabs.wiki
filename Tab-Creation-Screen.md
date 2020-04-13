@@ -35,4 +35,6 @@ On the right, you'll find your musical selectors. From left to right, they are:
 
 The key bar presides below the kalimba, and it represents the current key your kalimba is tuned to. If you click on a note name, you can change the tone of the note. I.e., if you click on C4, you can add a sharp, flat, or natural. 
 
+## Misc Functions
 
+- right clicking a note on the kalimba will add or remove a row depending on which tine you right click. For those left of the middle, it will remove the row, and those right will add a row above the row you right clicked.
