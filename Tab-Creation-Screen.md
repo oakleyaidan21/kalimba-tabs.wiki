@@ -2,13 +2,13 @@ In this page you will find instructions for how to use the Tab Creator.
 
 # Overview
 
-This is the tab creator: ![](https://i.imgur.com/xsqFgrh.png)
+This is the tab creator: ![](https://imgur.com/ZIfYwvc.png)
 
 Let's go over each of its features
 
 ## The Kalimba
 
-![](https://i.imgur.com/TBNmlpg.png)
+![](https://imgur.com/xx03e0o.png)
 
 The 17 lines in the middle of the screen represent the kalimba in which you will write your tabs. Get a feel for it by moving your mouse over it, clicking it, and scrolling along it. Here you'll place the notes of your song.
 
@@ -20,7 +20,7 @@ Above the kalimba resides the toolbar, which holds buttons to activate different
 
 On the left, you'll find your file functions. 
 
-![](https://i.imgur.com/EKuLYO7.png)
+![](https://imgur.com/P97abru.png)
 
 From left to right, they are:
 - Home: goes to the home screen
@@ -33,13 +33,13 @@ From left to right, they are:
 
 In the middle, you can change the title and tempo by clicking on them. In order to confirm the title and tempo changes, press "enter" when you're done
 
-![](https://i.imgur.com/GwOkQnU.png)
+![](https://imgur.com/krbsgd1.png)
 
 ### Musical Selectors
 
 On the right, you'll find your musical selectors. 
 
-![](https://i.imgur.com/qQ33beA.png)
+![](https://imgur.com/oiMcCum.png)
 
 From left to right, they are:
 - Selection Mode: When clicked, allows you to selected a series of rows from the kalimba by clicking on them. You can then paste the selection by right clicking a row
@@ -54,7 +54,7 @@ From left to right, they are:
 
 When you right click a note, the misc functions bar will appear on the top left of the kalimba. 
 
-![](https://i.imgur.com/v5jp3bP.png)
+![](https://imgur.com/yfgD7bu.png)
 
 From left to right, the buttons are:
 
@@ -68,4 +68,4 @@ From left to right, the buttons are:
 
 The key bar presides below the kalimba, and it represents the current key your kalimba is tuned to. If you click on a note name, you can change the tone of the note. I.e., if you click on C4, you can add a sharp, flat, or natural. 
 
-![](https://i.imgur.com/Jlm70Lq.png)
+![](https://imgur.com/5TtNHBP.png)
