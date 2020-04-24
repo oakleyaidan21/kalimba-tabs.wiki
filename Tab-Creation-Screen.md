@@ -24,8 +24,10 @@ On the left, you'll find your file functions.
 
 From left to right, they are:
 - Home: goes to the home screen
-- Save: saves the tabs on the kalimba
+- New: opens a new song on the kalimba
 - Open: opens a song you've saved
+- Save: saves the tabs on the kalimba
+
 - Export: creates a pdf of your tabs (currently buggy)
 - Play: plays whatever notes are on the kalimba currently. Left click plays from the beginning of the song, right click plays from the last note you edited. 
 
